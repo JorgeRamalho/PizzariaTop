@@ -4,7 +4,13 @@ import prettier from "eslint-config-prettier";
 
 export default tseslint.config(
   {
-    ignores: ["node_modules/**", "site/js/**", "**/*.canvas.tsx", "package-lock.json"],
+    ignores: [
+      "node_modules/**",
+      "site/js/**",
+      "public/**",
+      "**/*.canvas.tsx",
+      "package-lock.json",
+    ],
   },
   eslint.configs.recommended,
   ...tseslint.configs.recommended,

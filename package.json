@@ -4,7 +4,7 @@
   "description": "Site delivery Pizzaria Top",
   "private": true,
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && node scripts/export-static.mjs",
     "watch": "tsc --watch",
     "serve": "npx --yes serve . -p 3000",
     "lint": "eslint .",
