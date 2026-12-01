@@ -1,6 +1,6 @@
 📌 ## Pizzaria Top - A melhor pizza
 
-🌐 ## Website Link do projeto online: https://bancoyona.netlify.app/
+🌐 ## Website Link do projeto online: https://pizzariatop.vercel.app/
 
 📂 ## Repositório: https://github.com//JorgeRamalho/PizzariaTop
 
